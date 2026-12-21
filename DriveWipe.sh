@@ -1,7 +1,9 @@
 #!/bin/bash
 
 DRIVE="/dev/sdb"
-LOG="/home/spicyboi/Desktop/vault88_reports/nwipe_$(basename $DRIVE).log"
+LOG="~/Desktop/vault88_reports/nwipe_$(basename $DRIVE).log"
+OPERATOR="Your Name"
+CLIENT="Client Name"
 
 echo "⚠️  VAULT 88 DRIVE WIPE PIPELINE ⚠️"
 echo "Target drive: $DRIVE"
@@ -14,4 +16,4 @@ fi
 sudo python3 vault88scan.py pre "$DRIVE"
 sudo nwipe --logfile "$LOG" "$DRIVE"
 sudo python3 vault88scan.py post "$DRIVE"
-sudo python3 vault88scan.py --cert "$DRIVE" --nwipe-log "$LOG" --operator "Jason Pinero" --client "Test" --pdf
+sudo python3 vault88scan.py --cert "$DRIVE" --nwipe-log "$LOG" --operator "$OPERATOR" --client "$CLIENT" --pdf
