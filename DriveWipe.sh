@@ -14,6 +14,7 @@ if [[ "$confirm" != "y" && "$confirm" != "Y" ]]; then
 fi
 
 sudo python3 vault88scan.py pre "$DRIVE"
+mkdir -p "$(dirname "$LOG")"
 sudo nwipe --logfile "$LOG" "$DRIVE"
 sudo python3 vault88scan.py post "$DRIVE"
 sudo python3 vault88scan.py --cert "$DRIVE" --nwipe-log "$LOG" --operator "$OPERATOR" --client "$CLIENT" --pdf
