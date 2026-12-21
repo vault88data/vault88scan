@@ -3,7 +3,7 @@
 Vault 88 - Drive Assessment & Destruction Evidence Tool
 NIST SP 800-88 aligned pre/post capture + Certificate of Destruction.
 
-# Copyright (c) 2026 Jason Pinero
+# Copyright (c) 2026 Vault 88 Data Management
 # Licensed under the MIT License. See LICENSE file in the project root.
 
 Usage:
